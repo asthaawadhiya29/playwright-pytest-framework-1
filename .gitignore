@@ -3,6 +3,14 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Sensitive credentials
+.env
+credentials.json
+
+# Python cache / compiled files
+*.pyc
+
+
 # C extensions
 *.so
 
